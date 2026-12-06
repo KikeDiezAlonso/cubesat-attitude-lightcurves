@@ -1,0 +1,8 @@
+numpy
+scipy
+h5py
+skyfield
+sgp4
+tensorflow>=2.16
+scikit-learn
+matplotlib

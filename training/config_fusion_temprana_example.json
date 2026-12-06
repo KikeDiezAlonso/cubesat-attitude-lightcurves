@@ -1,0 +1,38 @@
+{
+  "dataset": "./cubesats_work/dataset03/data/cubesat_simdatasetV3_2obs_100000grupos_seed12345.h5",
+  "experimento": "fusion_temprana",
+  "canales": [
+    "delta_mag_obs1",
+    "cos_phi_obs1",
+    "delta_mag_obs2",
+    "cos_phi_obs2"
+  ],
+  "directorio_resultados": "./cubesats_work/dataset03/results/comparativa_300ep/cnn_V3_100000_fusion_temprana_seed_12345_max300ep_es20_rlr7",
+  "seed": 12345,
+  "batch_size": 256,
+  "epochs_maximas": 300,
+  "learning_rate": 0.001,
+  "early_stopping_patience": 20,
+  "reduce_lr_patience": 7,
+  "train_shape": [
+    280000,
+    300,
+    4
+  ],
+  "validation_shape": [
+    60000,
+    300,
+    4
+  ],
+  "test_shape": [
+    60000,
+    300,
+    4
+  ],
+  "numero_parametros": 44452,
+  "protocolo_entrenamiento": "max300ep_es20_rlr7",
+  "reduce_lr_factor": 0.5,
+  "min_learning_rate": 1e-06,
+  "pesos_compartidos": false,
+  "simulador_config_json": "{\n  \"n_muestras_por_clase\": 100000,\n  \"ventana_simulacion\": 300,\n  \"archivo_salida\": \"./cubesats_work/dataset03/data/cubesat_simdatasetV3_2obs_100000grupos_seed12345.h5\",\n  \"seed\": 12345,\n  \"debug\": false,\n  \"pointing_error_rho\": 0.95,\n  \"pointing_error_rms_deg\": 0.01,\n  \"pointing_error_max_deg\": 0.1,\n  \"max_grupos_intentados\": 2000000,\n  \"max_intentos_geometria\": 3000,\n  \"nombre_observador_1\": \"observatorio_1\",\n  \"lat_observador_1_deg\": 43.02,\n  \"lon_observador_1_deg\": -5.9,\n  \"elevacion_observador_1_m\": 0.0,\n  \"nombre_observador_2\": \"toulouse\",\n  \"lat_observador_2_deg\": 43.6,\n  \"lon_observador_2_deg\": 1.433056,\n  \"elevacion_observador_2_m\": 0.0,\n  \"altura_minima_grados\": 10.0,\n  \"distancia_minima_m\": 300000.0,\n  \"filtrar_observador_oscuro\": true,\n  \"altura_sol_maxima_observador_deg\": -6.0,\n  \"filtrar_satelite_iluminado\": true,\n  \"max_puntos_no_iluminados\": 30,\n  \"constante_solar\": 1361.0,\n  \"mag_sol\": -26.74,\n  \"ua_metros\": 149597870700.0,\n  \"k_extincion\": 0.2,\n  \"mag_min_admisible\": -5.0,\n  \"mag_max_admisible\": 20.0,\n  \"magnitud_referencia_snr\": 14.0,\n  \"snr_referencia\": 10.0,\n  \"snr_minima\": 10.0,\n  \"fraccion_minima_snr\": 0.9,\n  \"max_nans_curva\": 20,\n  \"distancia_referencia_m\": 500000.0,\n  \"url_celestrak\": \"https://celestrak.org/NORAD/elements/gp.php?GROUP=cubesat&FORMAT=tle\",\n  \"archivo_tle_local\": \"cubesats_modernos.txt\"\n}"
+}
